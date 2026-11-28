@@ -12,9 +12,10 @@ COGS 118D Final Project (Option 1: analyze a dataset) · Derrick Chen, Junior Ca
 analysis.ipynb            main analysis (describe → GLM → mixed model → mediation → checks → compare)
 src/preprocess.py         raw PhysioNet files → one row per 30-s interval (data/processed/epochs.csv)
 src/helpers.py            plotting colors, participant-split CV, metrics, ICC, diagnostics, cluster bootstrap
+src/slide_figures.py      slide-sized figures in the deck's colors (figures/slides/)
 data/processed/epochs.csv cleaned per-interval table (27,211 rows, ~1.8 MB), committed so no download is needed
 data/raw/                 raw download (~550 MB zip / 2.2 GB), git-ignored
-figures/                  figures saved by the notebook for the slides
+figures/                  figures saved by the notebook; figures/slides/ holds the versions used in the deck
 ```
 
 ## Run it
