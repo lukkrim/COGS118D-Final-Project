@@ -1,0 +1,14 @@
+# Raw PhysioNet download (~550 MB zip, ~2.2 GB unzipped). Re-create with:
+#   python src/preprocess.py --download
+data/raw/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
